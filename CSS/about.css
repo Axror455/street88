@@ -1,0 +1,267 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    width: 1600px;
+    height: 65px;
+    background-color: black;
+}
+
+.container {
+    width: 1600px;
+
+}
+
+.head {
+    display: flex;
+}
+
+.header__menu {
+    display: flex;
+    list-style: none;
+    margin-left: 440px;
+    gap: 27px;
+    margin-top: 22px;
+}
+
+.header__img {
+    width: 216px;
+    height: 53px;
+    margin-left: 245px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.header__link {
+    text-decoration: none;
+    font-family:'Raleway' ;
+    color: #fff;
+}
+
+.a {
+    width: 93px;
+    height: 65px;
+    background: #69CF17BF;
+    position: absolute;
+    margin-left: 884px;
+}
+
+.header__link:hover {
+    color: #69CF17BF;
+    transition: 0.3s;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero__wrapper {
+    width: 1600px;
+    height: 700px;
+    background-image: url('../img/hero_img.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero__wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.hero__content {
+    position: relative;
+    z-index: 2;
+    margin-left: 245px;
+    max-width: 620px;
+}
+
+.hero__title {
+    font-family: 'Raleway';
+    width: 732px;
+    height: 85px;
+    line-height: 100%;
+    font-size: 72px;
+    font-weight: 900;
+    color: #69CF17BF;
+    margin: 0;
+}
+
+.hero__subtitle {
+    font-family: 'Raleway';
+    font-weight: 400px;
+    font-size: 36px;
+    color: #69CF17BF;
+    margin: 10px 0 25px 0;
+}
+
+.hero__text {
+    font-family: 'Raleway';
+    width: 1110px;
+    font-weight: 400px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.hero__actions {
+    display: flex;
+    gap: 600px;
+}
+
+.hero__price {
+    background: #69CF17BF;
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    padding: 18px 40px;
+    border-radius: 6px;
+}
+
+.hero__btn {
+    background: #69CF17BF;
+    color: white;
+    border: none;
+    padding: 18px 48px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.work__section {
+    width: 1600px;
+    background-color: #000;
+}
+
+.work__section-img {
+    width: 1110px;
+    height: 600px;
+    margin-top: 30px;
+    margin-left: 245px;
+    inset: 0;
+}
+
+.work__section-title {
+    position: absolute;
+    width: 283px;
+    height: 65px;
+    font-family: 'Raleway';
+    font-weight: 700;
+    font-size: 55px;
+    line-height: 100%;
+    color: #69CF17B2;
+    margin-top: 290px;
+    margin-left: 658px;
+}
+
+.work__section-text {
+    color: #fff;
+    width: 1110px;
+    height: 403px;
+    font-family: 'Raleway';
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 25px;
+    margin-left: 241px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.manzil {
+    width: 1600px;
+    height: 80px;
+}
+
+.end__section-title {
+    font-family: 'Raleway';
+    width: 263px;
+    height: 40px;
+    color: #69CF17;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 40px;
+    margin-top: 20px;
+    margin-left: 668px;
+    margin-bottom:20px ;
+}
+
+.end__section-map {
+    width: 1600px;
+    height: 500px;
+}
+
+.site__footer {
+    width: 1600px;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #000000 0%, #69CF1780 100%);
+}
+
+.logo_and_number {
+    display: flex;
+}
+
+.footer__img {
+    width: 216px;
+    height: 53px;
+    margin-left: 245px;
+    margin-top: 30px;
+}
+
+.footer__number {
+    color: #fff;
+    width: 169px;
+    height: 23px;
+    margin-top: 45px;
+    margin-left: 725px;
+    font-family: 'Roboto';
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+}
+
+.footer__link {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin-left: 680px;
+    margin-top: 164px;
+    margin-bottom: 81px;
+}
+
+.footer_link {
+    text-decoration: none;
+    color: #fff;
+    width: 56px;
+    height: 23px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 100%;
+    font-family: 'Roboto';
+}
+
+.foot {
+    width: 1600px;
+    height: 57px;
+    background-color: #1A3406;
+}
+
+
+.footer_iT {
+    width: 344px;
+    height: 19px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    margin-left: 670px;
+    margin-top: 19px;
+    margin-bottom: 19px;
+}
+
